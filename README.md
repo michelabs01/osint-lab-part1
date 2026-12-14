@@ -49,3 +49,8 @@ graph TD
     style P fill:#15803d,color:#fff
     style A fill:#b91c1c,color:#fff
 ```
+
+---
+
+## 🚀 Prosegui con la Parte 2 (Hands-On Lab)
+Metti in pratica quanto appreso nel laboratorio pratico con Docker e simulazione aziendale: **[OSINT Lab — Parte 2](https://github.com/michelabs01/osint-lab-part2)**
